@@ -1,0 +1,557 @@
+!Doctype html>
+<html lang="en">
+  <hea<d>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Tech &amp; Coding Fair 2026</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 32px 16px;
+        background-color: #121212;
+        color: #1f1f1f;
+        font-family: "Helvetica Neue", Helvetica, "Segoe UI", Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 1000px;
+        margin: auto;
+        background-color: #ffffff;
+        border: 1px solid #2e2e2e;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+      }
+
+      h1,
+      h2 {
+        font-family: "Georgia", "Times New Roman", serif;
+        color: #111111;
+        letter-spacing: 0.4px;
+        margin-top: 0;
+      }
+
+      h2 {
+        font-size: 1.85rem;
+        font-weight: 700;
+        padding-bottom: 12px;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #1a1a1a;
+      }
+
+      h3 {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #141414;
+        margin-top: 0;
+        margin-bottom: 10px;
+        letter-spacing: 0.2px;
+      }
+
+      p {
+        font-size: 1rem;
+        line-height: 1.75;
+        color: #3a3a3a;
+        margin-top: 0;
+        margin-bottom: 16px;
+      }
+
+      .section-label {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: #555555;
+        background-color: #efefef;
+        padding: 4px 10px;
+        border-radius: 4px;
+        margin-bottom: 10px;
+      }
+
+      nav {
+        background-color: #0d0d0d;
+        border-bottom: 1px solid #2b2b2b;
+        padding: 0 28px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+
+      .nav-brand {
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.95rem;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        padding: 16px 0;
+      }
+
+      nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 6px;
+      }
+
+      nav ul li {
+        display: inline-block;
+      }
+
+      nav ul li a {
+        display: inline-block;
+        padding: 18px 20px;
+        color: #e6e6e6;
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition:
+          background-color 0.25s ease,
+          color 0.25s ease;
+      }
+
+      nav ul li a:hover {
+        background-color: #3b3b3b;
+        color: #ffffff;
+      }
+
+      #home {
+        background-image:
+          linear-gradient(rgba(10, 10, 10, 0.72), rgba(10, 10, 10, 0.86)),
+          url("images/event-bg.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        color: #ffffff;
+        text-align: center;
+        padding: 96px 32px;
+        border-bottom: 2px solid #222222;
+      }
+
+      .org-badge {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #d4d4d4;
+        border: 1px solid #6e6e6e;
+        background-color: rgba(25, 25, 25, 0.75);
+        padding: 6px 16px;
+        border-radius: 30px;
+        margin-bottom: 18px;
+      }
+
+      #home h1 {
+        color: #ffffff;
+        font-size: 2.75rem;
+        margin-bottom: 14px;
+        letter-spacing: 0.8px;
+      }
+
+      #home .tagline {
+        color: #dcdcdc;
+        font-size: 1.2rem;
+        font-weight: 400;
+        max-width: 680px;
+        margin: 0 auto 30px auto;
+      }
+
+      #home .event-meta {
+        display: inline-block;
+        background-color: rgba(18, 18, 18, 0.9);
+        color: #f2f2f2;
+        padding: 14px 26px;
+        border: 1px solid #5a5a5a;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        margin-bottom: 0;
+      }
+
+      #about,
+      #program,
+      #join {
+        padding: 48px 40px;
+        border-bottom: 1px solid #e2e2e2;
+      }
+
+      #program {
+        background-color: #f7f7f7;
+      }
+
+      .activity-card {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        background-color: #fafafa;
+        border: 2px solid #444444;
+        border-radius: 10px;
+        padding: 22px;
+        margin-bottom: 20px;
+        transition:
+          background-color 0.2s ease,
+          border-color 0.2s ease;
+      }
+
+      .activity-card:hover {
+        background-color: #f0f0f0;
+        border-color: #111111;
+      }
+
+      .activity-card img {
+        width: 190px;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 6px;
+        border: 1px solid #888888;
+        filter: grayscale(100%);
+        flex-shrink: 0;
+      }
+
+      .activity-card-content {
+        flex: 1;
+      }
+
+      .activity-card p {
+        margin-bottom: 0;
+      }
+
+      .activity-tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        color: #ffffff;
+        background-color: #262626;
+        padding: 3px 9px;
+        border-radius: 4px;
+        margin-bottom: 8px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background-color: #ffffff;
+      }
+
+      table th,
+      table td {
+        border: 1px solid #595959;
+        padding: 15px 18px;
+        text-align: left;
+        font-size: 0.96rem;
+      }
+
+      table thead tr {
+        background-color: #171717;
+        color: #ffffff;
+      }
+
+      table th {
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+      }
+
+      table tbody tr:nth-child(even) {
+        background-color: #f0f0f0;
+      }
+
+      table tbody tr:hover {
+        background-color: #e4e4e4;
+      }
+
+      .join-columns {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+      }
+
+      .join-box {
+        flex: 1;
+        min-width: 280px;
+        background-color: #f8f8f8;
+        border: 1px solid #bcbcbc;
+        border-radius: 8px;
+        padding: 22px 24px;
+      }
+
+      ol,
+      ul {
+        color: #2b2b2b;
+        line-height: 1.8;
+        margin-top: 8px;
+        margin-bottom: 0;
+        padding-left: 22px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      a,
+      a:visited,
+      a:active {
+        color: #141414;
+      }
+
+      .back-top-container {
+        margin-top: 32px;
+        margin-bottom: 0;
+        text-align: right;
+      }
+
+      .back-to-top,
+      .back-to-top:visited {
+        display: inline-block;
+        background-color: #141414;
+        color: #ffffff;
+        text-decoration: none;
+        padding: 12px 22px;
+        border-radius: 6px;
+        border: 1px solid #141414;
+        font-size: 0.9rem;
+        font-weight: 600;
+        letter-spacing: 0.6px;
+        transition:
+          background-color 0.2s ease,
+          color 0.2s ease;
+      }
+
+      .back-to-top:hover {
+        background-color: #484848;
+        border-color: #484848;
+        color: #ffffff;
+      }
+
+      footer {
+        background-color: #0f0f0f;
+        text-align: center;
+        padding: 22px 24px;
+      }
+
+      footer p {
+        color: #b8b8b8;
+        font-size: 0.88rem;
+        margin: 0;
+      }
+
+      @media (max-width: 680px) {
+        .activity-card {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .activity-card img {
+          width: 100%;
+          height: 180px;
+        }
+
+        nav {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="nav-brand">UCS // Event 2026</div>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#join">Join</a></li>
+        </ul>
+      </nav>
+
+      <section id="home">
+        <span class="org-badge">University Computer Society Presents</span>
+        <h1>Campus Tech &amp; Coding Fair 2026</h1>
+        <p class="tagline">
+          Minimalist Design. Clean Code. Student Innovation in Action.
+        </p>
+        <p class="event-meta">
+          <strong>Date:</strong> December 12, 2026 &nbsp;&bull;&nbsp;
+          <strong>Time:</strong> 9:00 AM – 4:30 PM &nbsp;&bull;&nbsp;
+          <strong>Venue:</strong> Main University Auditorium &amp; Innovation
+          Hall
+        </p>
+      </section>
+
+      <section id="about">
+        <span class="section-label">Overview</span>
+        <h2>About the Event</h2>
+        <p>
+          The Campus Tech &amp; Coding Fair 2026 is an annual student-organized
+          event hosted by the University Computer Society to unite aspiring
+          software developers, UI designers, and student problem-solvers across
+          campus. Open to all undergraduate and graduate students from every
+          department, this one-day gathering provides a collaborative space to
+          learn practical coding skills, test technical knowledge, and showcase
+          original student projects.
+        </p>
+
+        <div class="activity-card">
+          <img src="image2.jpg" alt="Coding Workshop" />
+          <div class="activity-card-content">
+            <span class="activity-tag">Activity 01</span>
+            <h3>Coding Workshop</h3>
+            <p>
+              Join a hands-on programming session guided by senior student
+              mentors and faculty advisers. Participants will practice
+              structuring clean HTML and CSS layouts, debugging code
+              efficiently, and building responsive web interfaces from scratch.
+            </p>
+          </div>
+        </div>
+
+        <div class="activity-card">
+          <img src="image3.jpg" alt="Technology Quiz" />
+          <div class="activity-card-content">
+            <span class="activity-tag">Activity 02</span>
+            <h3>Technology Quiz</h3>
+            <p>
+              Challenge yourself in a fast-paced quiz bowl covering computer
+              science fundamentals, web technologies, cybersecurity awareness,
+              and computing history. Students can compete individually or in
+              pairs for certificates and campus recognition.
+            </p>
+          </div>
+        </div>
+
+        <div class="activity-card">
+          <img src="image.jpg" alt="Student Project Showcase" />
+          <div class="activity-card-content">
+            <span class="activity-tag">Activity 03</span>
+            <h3>Student Project Showcase</h3>
+            <p>
+              Explore live demonstrations of web applications, software tools,
+              and capstone prototypes built by fellow students. Attendees can
+              test the projects firsthand, exchange ideas with the creators, and
+              vote for the Best Student Project Award.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="program">
+        <span class="section-label">Schedule</span>
+        <h2>Event Program</h2>
+        <p>
+          Review the full day's timetable below so you can plan which sessions
+          and activities to attend.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Activity</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>09:00 AM – 09:45 AM</td>
+              <td>Participant Check-In &amp; Opening Remarks</td>
+              <td>Main Auditorium Lobby</td>
+            </tr>
+            <tr>
+              <td>10:00 AM – 12:00 PM</td>
+              <td>Hands-On Coding Workshop</td>
+              <td>Computer Lab 204</td>
+            </tr>
+            <tr>
+              <td>12:00 PM – 01:00 PM</td>
+              <td>Lunch Break &amp; Open Student Networking</td>
+              <td>Student Center Courtyard</td>
+            </tr>
+            <tr>
+              <td>01:00 PM – 02:30 PM</td>
+              <td>Inter-Department Technology Quiz</td>
+              <td>Main University Auditorium</td>
+            </tr>
+            <tr>
+              <td>02:30 PM – 04:30 PM</td>
+              <td>Student Project Showcase &amp; Closing Awards</td>
+              <td>Innovation Hall Exhibition Room</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="join">
+        <span class="section-label">Participation</span>
+        <h2>How to Join</h2>
+        <p>
+          Registration is free for all currently enrolled students. Follow the
+          steps below and check the list of items to bring on event day.
+        </p>
+
+        <div class="join-columns">
+          <div class="join-box">
+            <h3>Steps to Register</h3>
+            <ol>
+              <li>
+                Visit the University Computer Society booth at the Student
+                Center.
+              </li>
+              <li>
+                Write your name, student number, and preferred activity on the
+                registration sheet.
+              </li>
+              <li>
+                Present your valid University Student ID for verification.
+              </li>
+              <li>
+                Claim your participant pass at the Auditorium Lobby on December
+                12 before 9:00 AM.
+              </li>
+            </ol>
+          </div>
+
+          <div class="join-box">
+            <h3>What to Bring (Reminders)</h3>
+            <ul>
+              <li>Valid University Student ID card</li>
+              <li>Laptop and charger (recommended for the Coding Workshop)</li>
+              <li>Notebook and black or gray pen for notes</li>
+              <li>Personal tumbler or water bottle</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="back-top-container">
+          <a href="#home" class="back-to-top">&uarr; Back to Top</a>
+        </p>
+      </section>
+
+      <footer>
+        <p>
+          &copy; 2026 University Computer Society &bull; Campus Tech &amp;
+          Coding Fair. All rights reserved.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
